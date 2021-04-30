@@ -53,7 +53,7 @@ You can remap the topics with the corresponding one in `beam.launch` file from o
 
 ---
 
-**Maybe it should be better to create your own launch file with the steps describe in the precedent section.
+**Maybe it should be better to create your own launch file with the steps describe in the precedent section.**
 
 ---
 
