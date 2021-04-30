@@ -53,6 +53,10 @@ You can remap the topics with the corresponding one in `beam.launch` file from o
 
 ---
 
+**Maybe it should be better to create your own launch file with the steps describe in the precedent section.
+
+---
+
 **Note 2:** This documentation is not exhaustive and need to be complete.
 
 For more information on how to run Beam on simulation as well as in real life take a look at the [Package Information](https://github.com/introlab/agewell-smart-beam/blob/dev_sim/ros_pkgs/robots/beam/beam_bringup/README.md) (private)
